@@ -145,7 +145,7 @@ calls.offer(new Call("General service question", 1));
 		
 		if(response == 2) {
 			Call toAddress = calls.peek();
-			System.out.println("The highest priority call as of right now is " + toAddress);
+			System.out.println("The highest priority call as of right now is " + toAddress + ". Would you like to address this issue? ");
 			boolean address = input.nextBoolean();
 			if(address) {
 				calls.remove();
@@ -153,7 +153,7 @@ calls.offer(new Call("General service question", 1));
 			} else {
 				System.out.println("You haven't addressed any calls.");
 			}
-			System.out.println("There are now " + calls.size() + "calls left.");
+			System.out.println("There are now " + calls.size() + " calls left.");
 		}
 		
 		
